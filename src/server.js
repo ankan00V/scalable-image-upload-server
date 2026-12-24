@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const express = require('express');
 const dotenv = require('dotenv');
 const uploadRoutes = require('./routes/upload');
